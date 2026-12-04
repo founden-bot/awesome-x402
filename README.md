@@ -1055,6 +1055,8 @@ Connect with the x402 community.
 
 ## 🌟 Ecosystem Projects
 
+- [Almighty 3D](https://almighty.you) - Pay-per-call AI text-to-3D and image-to-3D GLB generation API for AI agents ($1.00 USD per textured 3D model, no API keys or signup). Dual-protocol HTTP 402 supporting x402 USDC on Base and Stripe MPP Tempo USDC.e (`POST /api/v1/generate-3d`, free `GET /api/v1/generate-3d/{id}` status poll), paired with a keyless remote MCP server (`you.almighty/3d-tools`). ([OpenAPI](https://almighty.you/openapi.json)) | ([Discovery](https://almighty.you/.well-known/x402)) | ([llms.txt](https://almighty.you/llms.txt)) | ([x402scan](https://www.x402scan.com/server/86a8f44c-d080-46d7-aa2c-68c4e2255b25)) | ([MCP](https://github.com/founden-bot/almighty-3d-mcp))
+
 - [Registry & Sanctions Data](https://data.japanagent.dev) - KYB & compliance primitives for agents: GLEIF company resolution, OFAC/EU/UN sanctions screening with ownership-chain traversal (catches sanctioned parents behind clean subsidiaries), OSV vulnerability checks and FDA recalls. HTTP + paid MCP server, pay-per-call USDC on Base. No API keys.
 
 - [RobinX](https://robinx.io) — Deployer-reputation and insider-flow intelligence for Robinhood Chain (chain 4663) memecoins, computed from complete on-chain history since genesis. Paid x402 endpoints on Base USDC (no API key): `GET /verdict/{token}` ($0.02) composite buy-risk verdict, `GET /deployer/{address}` ($0.01) reputation rap sheet, `GET /feed/new` ($0.01) pollable scored launch feed. Public methodology + live out-of-sample calibration; MCP server for agent integration. ([Methodology](https://robinx.io/methodology)) | ([Discovery](https://api.robinx.io/.well-known/x402)) | ([MCP](https://www.npmjs.com/package/robinx-mcp))
